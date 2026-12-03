@@ -1,0 +1,49 @@
+# Gleam
+build/
+*.beam
+erl_crash.dump
+
+# Elm
+elm-stuff/
+
+# Node (JS tooling, web components)
+node_modules/
+dist/
+
+# Python (ranker service, one-off migration tool)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Nix / devenv / direnv
+result
+result-*
+.devenv/
+.devenv.flake.nix
+.direnv/
+
+# Secrets and local configuration: never commit these
+.env
+.env.*
+!.env.example
+*.secret
+secrets/
+
+# Local data: databases, blobs, PDF caches, dumps, exports
+data/
+blobs/
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.asreview
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
