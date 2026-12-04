@@ -13,9 +13,9 @@ Keep this list up to date whenever code derived from ASReview is added or remove
 | Part | Where | Origin | Status |
 |---|---|---|---|
 | Ranker service: feature extraction, classifier, query strategy, balancing | `ranker/` (planned, Spec 0007 S15) | `asreview/models/` of ASReview LAB 3.0.6, Apache-2.0 | Planned. Files taken from ASReview keep their original copyright notice and carry a note that they were changed. |
-| One-off migration tool | separate, outside this repository | Reads the fork's storage formats | Temporary. Deleted after the cutover (Spec 0007 S19). |
+| User interface conventions: the screening flow, the record card with its labelling buttons, the Collection, tag groups and lists, project setup and team pages | `frontend/` (planned) | The ASReview LAB web app | remama's interface is written from scratch in Elm, but follows most of ASReview's conventions. |
 
-Everything else in this repository is written for remama.
+All code in this repository is written for remama, except the files listed above as taken from ASReview.
 
 ## Where ASReview's name may still appear
 

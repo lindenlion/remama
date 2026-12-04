@@ -51,8 +51,8 @@ Sources: 107 HTTP routes (`webapp/app.py`, `_api/auth.py`, `_api/admin.py`, `_ap
 | C8 | Delete a project | yes | `DELETE /projects/<id>/delete`, ProjectDeleteDialog | later | |
 | C9 | Export the results as a dataset (CSV, TSV, RIS, XLSX, with labels) | – | `/export_dataset`, `/dataset_writer`, ExportDialog | **day one** as CSV and XLSX: users need their results | |
 | C10 | Export a whole project as a file | – | `/export_project` | later (without secrets, D4) | |
-| C11 | Import a project file | yes | `POST /projects/import`, ImportProject | later; old exports go through the migration tool | |
-| C12 | Upgrade old projects | yes | `PUT /upgrade/projects` | drop: the migration tool replaces it | |
+| C11 | Import a project file | yes | `POST /projects/import`, ImportProject | later; old exports go through the built-in import | |
+| C12 | Upgrade old projects | yes | `PUT /upgrade/projects` | drop: the built-in import replaces it | |
 | C13 | Simulation projects and pages | yes | `/simulations` routes, `simulate` CLI | drop (non-goal) | |
 | C14 | Project data view (the records table) | – | `GET /projects/<id>/data` | later | |
 | C15 | Search records in a project | – | `GET /projects/<id>/search`, PriorSearch | later | |
@@ -129,7 +129,7 @@ Sources: 107 HTTP routes (`webapp/app.py`, `_api/auth.py`, `_api/admin.py`, `_ap
 | J2 | `auth-tool`: create the database, add users, reset passwords, list users | yes | entry point `auth-tool` | later: the admin pages cover it; a small CLI may still help | |
 | J3 | `simulate` | yes | entry point `simulate` | drop (C13) | |
 | J4 | `algorithms`: list models | – | entry point `algorithms` | drop | |
-| J5 | `migrate`: legacy migrations | yes | entry point `migrate` | drop: the migration tool replaces it | |
+| J5 | `migrate`: legacy migrations | yes | entry point `migrate` | drop: the built-in import replaces it | |
 
 ## K. Interface and the rest
 
