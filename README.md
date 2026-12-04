@@ -30,6 +30,8 @@ The plan is Spec 0007; the features that must work on the first day are decided 
 
 ## Development
 
+Every code change goes back to a user-accepted spec (`docs/specs/`) through an implementation plan (`docs/plans/`). How we work, and why: [docs/principles.md](docs/principles.md).
+
 The primary development branch is `mama`.
 
 Setup instructions follow with the first code. Test data and benchmarks: [docs/test-data.md](docs/test-data.md).
