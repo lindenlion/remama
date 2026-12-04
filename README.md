@@ -32,7 +32,7 @@ The plan is Spec 0007; the features that must work on the first day are decided 
 
 The primary development branch is `mama`.
 
-Setup instructions follow with the first code.
+Setup instructions follow with the first code. Test data and benchmarks: [docs/test-data.md](docs/test-data.md).
 
 ## License
 
